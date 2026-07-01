@@ -1,0 +1,12 @@
+{
+  "name": "slugify",
+  "version": "1.0.0",
+  "description": "Convert strings to URL-friendly slugs with Unicode support",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node test/index.js"
+  },
+  "keywords": ["slug", "slugify", "url", "seo", "unicode", "i18n"],
+  "author": "rareivy",
+  "license": "MIT"
+}
